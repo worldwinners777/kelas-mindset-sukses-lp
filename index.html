@@ -1,0 +1,1957 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Kelas Mindset Sukses 18日間無料プログラム。毎朝の短い学びと毎夕の紙とペンのワークで、考え方・感情・行動習慣を少しずつ見つめ直していきます。">
+<title>Kelas Mindset Sukses ｜ 18日間無料プログラム</title>
+<style>
+  /* ===========================================
+     COLOR & DESIGN TOKENS
+     =========================================== */
+  :root {
+    --color-bg: #ffffff;
+    --color-bg-soft: #f5faf6;
+    --color-bg-cream: #fbf8ef;
+    --color-light-green: #d8efdf;
+    --color-light-green-2: #eaf6ee;
+    --color-mid-green: #6fbf8a;
+    --color-deep-green: #1f5f3f;
+    --color-deep-green-dark: #16432c;
+    --color-gold: #d9c27a;
+    --color-gold-soft: #f3ecd2;
+    --color-gold-deep: #b89a4f;
+    --color-text: #233028;
+    --color-text-muted: #5a6660;
+    --color-border: #e3ece6;
+
+    --shadow-card: 0 6px 18px rgba(31, 95, 63, 0.08);
+    --shadow-card-strong: 0 14px 32px rgba(31, 95, 63, 0.14);
+    --shadow-button: 0 8px 20px rgba(31, 95, 63, 0.25);
+
+    --radius-card: 18px;
+    --radius-card-lg: 24px;
+    --radius-button: 999px;
+
+    --grad-hero: radial-gradient(1100px 500px at 85% -10%, rgba(217,194,122,0.18), transparent 60%),
+                 radial-gradient(900px 600px at -10% 110%, rgba(111,191,138,0.22), transparent 60%),
+                 linear-gradient(180deg, #f5faf6 0%, #ffffff 100%);
+    --grad-section-soft: linear-gradient(180deg, #ffffff 0%, #f7fbf7 100%);
+    --grad-cream: linear-gradient(180deg, #fbf8ef 0%, #ffffff 100%);
+    --grad-deep: linear-gradient(180deg, #ffffff 0%, #eaf6ee 100%);
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Segoe UI", system-ui, sans-serif;
+    color: var(--color-text);
+    background: var(--color-bg);
+    line-height: 1.8;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  img { max-width: 100%; display: block; }
+  a { color: var(--color-deep-green); text-decoration: none; }
+
+  /* ===========================================
+     LAYOUT HELPERS
+     =========================================== */
+  .container {
+    width: 100%;
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  .container--narrow {
+    max-width: 760px;
+  }
+
+  section {
+    padding: 64px 0;
+    position: relative;
+  }
+
+  .eyebrow {
+    display: inline-block;
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    color: var(--color-gold-deep);
+    background: var(--color-gold-soft);
+    padding: 4px 14px;
+    border-radius: var(--radius-button);
+    margin-bottom: 12px;
+    font-weight: 600;
+  }
+
+  .section-title {
+    font-size: 1.55rem;
+    line-height: 1.5;
+    color: var(--color-deep-green-dark);
+    text-align: center;
+    margin: 0 0 10px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+  }
+
+  .section-lead {
+    text-align: center;
+    color: var(--color-text-muted);
+    margin: 0 0 36px;
+    font-size: 0.95rem;
+  }
+
+  .section-head {
+    text-align: center;
+    margin-bottom: 36px;
+  }
+
+  /* Decorative leaves under section heading */
+  .deco-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 0 auto 24px;
+  }
+  .deco-divider::before,
+  .deco-divider::after {
+    content: "";
+    width: 36px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--color-mid-green), transparent);
+  }
+  .deco-divider span {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--color-gold);
+    box-shadow: 0 0 0 4px var(--color-gold-soft);
+  }
+
+  /* ===========================================
+     1. HEADER
+     =========================================== */
+  .site-header {
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--color-border);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+  }
+  .site-header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 20px;
+    max-width: 1080px;
+    margin: 0 auto;
+  }
+  .brand {
+    font-weight: 700;
+    color: var(--color-deep-green-dark);
+    font-size: 1rem;
+    letter-spacing: 0.02em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .brand__mark {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--color-deep-green), var(--color-mid-green));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 0.9rem;
+    box-shadow: 0 4px 10px rgba(31,95,63,0.25);
+  }
+  .brand__text small {
+    display: block;
+    font-size: 0.7rem;
+    color: var(--color-text-muted);
+    font-weight: 400;
+    margin-top: 2px;
+  }
+  .header-cta {
+    display: inline-block;
+    background: var(--color-deep-green);
+    color: #fff;
+    padding: 9px 18px;
+    border-radius: var(--radius-button);
+    font-size: 0.8rem;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(31,95,63,0.25);
+  }
+
+  /* ===========================================
+     2. HERO
+     =========================================== */
+  .hero {
+    background: var(--grad-hero);
+    padding: 56px 0 72px;
+    position: relative;
+    overflow: hidden;
+  }
+  /* Floating soft circles */
+  .hero::before,
+  .hero::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(2px);
+    pointer-events: none;
+  }
+  .hero::before {
+    width: 220px; height: 220px;
+    background: radial-gradient(circle, rgba(217,194,122,0.35), transparent 70%);
+    top: -60px; right: -40px;
+  }
+  .hero::after {
+    width: 280px; height: 280px;
+    background: radial-gradient(circle, rgba(111,191,138,0.25), transparent 70%);
+    bottom: -90px; left: -60px;
+  }
+  .hero__grid {
+    display: grid;
+    gap: 36px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+  }
+  .hero__copy { text-align: center; }
+  .hero__badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #ffffff;
+    color: var(--color-deep-green-dark);
+    border: 1px solid var(--color-gold);
+    padding: 6px 16px;
+    border-radius: var(--radius-button);
+    font-size: 0.78rem;
+    margin-bottom: 18px;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(217,194,122,0.2);
+  }
+  .hero__badge::before {
+    content: "";
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--color-gold);
+  }
+  .hero__title {
+    font-size: 1.7rem;
+    line-height: 1.5;
+    color: var(--color-deep-green-dark);
+    margin: 0 0 18px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+  }
+  .hero__title .accent {
+    background: linear-gradient(180deg, transparent 60%, rgba(217,194,122,0.45) 60%);
+    padding: 0 4px;
+  }
+  .hero__subtitle {
+    font-size: 0.98rem;
+    color: var(--color-text-muted);
+    margin: 0 0 28px;
+  }
+  .hero__cta-wrap { text-align: center; }
+
+  /* Hero right column: visual card stack */
+  .hero__visual {
+    position: relative;
+    display: grid;
+    gap: 14px;
+  }
+  .vc {
+    background: #ffffff;
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card-strong);
+    padding: 18px 18px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    border: 1px solid rgba(31,95,63,0.06);
+  }
+  .vc__icon {
+    width: 48px; height: 48px;
+    border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #fff;
+  }
+  .vc__icon--green { background: linear-gradient(135deg, var(--color-deep-green), var(--color-mid-green)); }
+  .vc__icon--gold  { background: linear-gradient(135deg, var(--color-gold-deep), var(--color-gold)); color: #fff; }
+  .vc__icon--cream { background: linear-gradient(135deg, #f0e6c0, #d9c27a); color: var(--color-deep-green-dark); }
+  .vc__body h4 {
+    margin: 0 0 2px;
+    font-size: 0.95rem;
+    color: var(--color-deep-green-dark);
+  }
+  .vc__body p {
+    margin: 0;
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+    line-height: 1.5;
+  }
+  .vc--featured {
+    background: linear-gradient(135deg, #ffffff 0%, #f5faf6 100%);
+    border: 1px solid var(--color-light-green);
+  }
+
+  /* ===========================================
+     3. EMPATHY
+     =========================================== */
+  .empathy {
+    background: var(--grad-section-soft);
+  }
+  .empathy__grid {
+    display: grid;
+    gap: 14px;
+    grid-template-columns: 1fr;
+  }
+  .empathy-card {
+    background: #ffffff;
+    border-radius: var(--radius-card);
+    padding: 18px 20px 18px 56px;
+    position: relative;
+    box-shadow: var(--shadow-card);
+    border: 1px solid var(--color-border);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .empathy-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-card-strong);
+  }
+  .empathy-card::before {
+    content: "";
+    position: absolute;
+    left: 18px; top: 22px;
+    width: 26px; height: 26px;
+    border-radius: 50%;
+    background: var(--color-light-green);
+    border: 2px solid var(--color-mid-green);
+  }
+  .empathy-card::after {
+    content: "?";
+    position: absolute;
+    left: 18px; top: 22px;
+    width: 26px; height: 26px;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--color-deep-green-dark);
+    font-weight: 700;
+    font-size: 0.85rem;
+  }
+  .empathy-card p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--color-text);
+  }
+
+  /* ===========================================
+     4. ABOUT
+     =========================================== */
+  .about {
+    background: var(--grad-cream);
+    position: relative;
+  }
+  .about::before {
+    content: "";
+    position: absolute;
+    top: 40px; right: -60px;
+    width: 200px; height: 200px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(217,194,122,0.2), transparent 70%);
+    pointer-events: none;
+  }
+  .about__card {
+    background: #ffffff;
+    border-radius: var(--radius-card-lg);
+    padding: 32px 26px;
+    box-shadow: var(--shadow-card-strong);
+    margin: 0 auto;
+    max-width: 780px;
+    border-top: 4px solid var(--color-gold);
+    position: relative;
+  }
+  .about__card::before {
+    content: "“";
+    position: absolute;
+    top: -10px; left: 22px;
+    background: var(--color-deep-green);
+    color: var(--color-gold-soft);
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.6rem;
+    font-weight: 700;
+    box-shadow: var(--shadow-card);
+  }
+  .about__card p {
+    margin: 0 0 14px;
+    font-size: 1rem;
+  }
+  .about__card p:last-child { margin-bottom: 0; }
+
+  /* ===========================================
+     5. ROUTINE
+     =========================================== */
+  .routine {
+    background: var(--grad-section-soft);
+  }
+  .routine__grid {
+    display: grid;
+    gap: 18px;
+    margin-top: 8px;
+  }
+  .routine-card {
+    background: #ffffff;
+    border-radius: var(--radius-card);
+    padding: 28px 24px;
+    box-shadow: var(--shadow-card);
+    border: 1px solid var(--color-border);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .routine-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-card-strong);
+  }
+  .routine-card--morning {
+    background: linear-gradient(160deg, #ffffff 0%, #fbf8ef 100%);
+  }
+  .routine-card--evening {
+    background: linear-gradient(160deg, #ffffff 0%, #eaf6ee 100%);
+  }
+  .routine-card__icon {
+    width: 52px; height: 52px;
+    border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 14px;
+    font-size: 1.5rem;
+  }
+  .routine-card--morning .routine-card__icon {
+    background: linear-gradient(135deg, var(--color-gold), var(--color-gold-soft));
+    color: #fff;
+  }
+  .routine-card--evening .routine-card__icon {
+    background: linear-gradient(135deg, var(--color-deep-green), var(--color-mid-green));
+    color: #fff;
+  }
+  .routine-card__label {
+    display: inline-block;
+    background: var(--color-light-green);
+    color: var(--color-deep-green-dark);
+    padding: 4px 12px;
+    border-radius: var(--radius-button);
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  .routine-card--morning .routine-card__label {
+    background: var(--color-gold-soft);
+    color: var(--color-gold-deep);
+  }
+  .routine-card__title {
+    font-size: 1.15rem;
+    color: var(--color-deep-green-dark);
+    margin: 0 0 10px;
+    font-weight: 700;
+  }
+  .routine-card__text {
+    margin: 0;
+    color: var(--color-text-muted);
+    font-size: 0.92rem;
+    line-height: 1.7;
+  }
+
+  /* ===========================================
+     6. NAVIGATORS
+     =========================================== */
+  .navigators {
+    background: var(--grad-cream);
+    position: relative;
+  }
+  .navigators::before,
+  .navigators::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+  }
+  .navigators::before {
+    top: 60px; left: -80px;
+    width: 220px; height: 220px;
+    background: radial-gradient(circle, rgba(111,191,138,0.18), transparent 70%);
+  }
+  .navigators::after {
+    bottom: 40px; right: -80px;
+    width: 240px; height: 240px;
+    background: radial-gradient(circle, rgba(217,194,122,0.18), transparent 70%);
+  }
+  .navigators__grid {
+    display: grid;
+    gap: 20px;
+    position: relative;
+    z-index: 1;
+  }
+  .nav-card {
+    background: #ffffff;
+    border-radius: var(--radius-card-lg);
+    padding: 0;
+    box-shadow: var(--shadow-card-strong);
+    overflow: hidden;
+    transition: transform 0.2s ease;
+    border: 1px solid var(--color-border);
+  }
+  .nav-card:hover { transform: translateY(-4px); }
+
+  .nav-card__top {
+    height: 110px;
+    position: relative;
+    overflow: hidden;
+  }
+  .nav-card--maya .nav-card__top {
+    background: linear-gradient(135deg, #d8efdf 0%, #6fbf8a 100%);
+  }
+  .nav-card--raka .nav-card__top {
+    background: linear-gradient(135deg, #f3ecd2 0%, #d9c27a 100%);
+  }
+  /* Soft pattern dots */
+  .nav-card__top::before,
+  .nav-card__top::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.35);
+  }
+  .nav-card__top::before {
+    width: 60px; height: 60px;
+    top: -20px; right: -20px;
+  }
+  .nav-card__top::after {
+    width: 90px; height: 90px;
+    bottom: -40px; left: 10px;
+    background: rgba(255,255,255,0.18);
+  }
+
+  .nav-avatar {
+    width: 96px; height: 96px;
+    border-radius: 50%;
+    margin: -52px auto 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #fff;
+    background: var(--color-mid-green);
+    border: 5px solid #ffffff;
+    box-shadow: var(--shadow-card-strong);
+    position: relative;
+    z-index: 2;
+  }
+  .nav-card--maya .nav-avatar {
+    background: linear-gradient(135deg, var(--color-deep-green), var(--color-mid-green));
+  }
+  .nav-card--raka .nav-avatar {
+    background: linear-gradient(135deg, var(--color-gold-deep), var(--color-gold));
+    color: #fff;
+  }
+  .nav-card__body {
+    padding: 0 22px 26px;
+    text-align: center;
+  }
+  .nav-card__body h3 {
+    margin: 0 0 4px;
+    color: var(--color-deep-green-dark);
+    font-size: 1.2rem;
+  }
+  .nav-card__role {
+    display: inline-block;
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+    margin-bottom: 14px;
+    background: var(--color-bg-soft);
+    padding: 3px 12px;
+    border-radius: var(--radius-button);
+  }
+  .nav-card__text {
+    margin: 0 0 14px;
+    font-size: 0.92rem;
+    color: var(--color-text);
+    line-height: 1.7;
+  }
+  .nav-card__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    justify-content: center;
+  }
+  .nav-card__tags span {
+    font-size: 0.72rem;
+    color: var(--color-deep-green-dark);
+    background: var(--color-light-green-2);
+    padding: 4px 10px;
+    border-radius: var(--radius-button);
+    border: 1px solid var(--color-light-green);
+  }
+  .nav-card--raka .nav-card__tags span {
+    background: var(--color-gold-soft);
+    color: var(--color-gold-deep);
+    border-color: var(--color-gold);
+  }
+  .nav-disclaimer {
+    margin-top: 24px;
+    font-size: 0.78rem;
+    color: var(--color-text-muted);
+    text-align: center;
+    background: rgba(255,255,255,0.6);
+    border: 1px dashed var(--color-border);
+    border-radius: 10px;
+    padding: 10px 14px;
+    max-width: 540px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* ===========================================
+     7. CHANGES
+     =========================================== */
+  .changes {
+    background: var(--grad-deep);
+  }
+  .changes__list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 12px;
+    grid-template-columns: 1fr;
+  }
+  .changes__list li {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 16px 20px 16px 56px;
+    position: relative;
+    font-size: 0.95rem;
+    box-shadow: var(--shadow-card);
+    border: 1px solid var(--color-border);
+  }
+  .changes__list li::before {
+    content: "✓";
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 28px;
+    height: 28px;
+    background: linear-gradient(135deg, var(--color-deep-green), var(--color-mid-green));
+    color: #fff;
+    border-radius: 50%;
+    font-size: 0.85rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(31,95,63,0.25);
+  }
+
+  /* ===========================================
+     8. SCHEDULE — phased
+     =========================================== */
+  .schedule {
+    background: var(--grad-section-soft);
+    position: relative;
+  }
+  .phase {
+    margin-bottom: 36px;
+  }
+  .phase:last-child { margin-bottom: 0; }
+  .phase__head {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+    background: #ffffff;
+    border-radius: var(--radius-card);
+    padding: 16px 20px;
+    box-shadow: var(--shadow-card);
+    border-left: 5px solid var(--color-mid-green);
+  }
+  .phase--2 .phase__head { border-left-color: var(--color-gold); }
+  .phase--3 .phase__head { border-left-color: var(--color-deep-green); }
+
+  .phase__num {
+    width: 44px; height: 44px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--color-deep-green), var(--color-mid-green));
+    color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700;
+    font-size: 0.9rem;
+    flex-shrink: 0;
+    box-shadow: 0 4px 10px rgba(31,95,63,0.2);
+  }
+  .phase--2 .phase__num {
+    background: linear-gradient(135deg, var(--color-gold-deep), var(--color-gold));
+  }
+  .phase--3 .phase__num {
+    background: linear-gradient(135deg, var(--color-deep-green-dark), var(--color-deep-green));
+  }
+  .phase__title {
+    margin: 0;
+    font-size: 1.05rem;
+    color: var(--color-deep-green-dark);
+    font-weight: 700;
+  }
+  .phase__title small {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--color-text-muted);
+    font-weight: 400;
+    margin-top: 2px;
+  }
+
+  .schedule__grid {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: 1fr;
+  }
+  .day-card {
+    background: #ffffff;
+    border-radius: var(--radius-card);
+    padding: 16px 18px;
+    box-shadow: var(--shadow-card);
+    display: grid;
+    grid-template-columns: 56px 1fr;
+    gap: 14px;
+    align-items: center;
+    border: 1px solid var(--color-border);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .day-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-card-strong);
+  }
+  .day-card__num {
+    background: linear-gradient(135deg, var(--color-deep-green), var(--color-mid-green));
+    color: #fff;
+    border-radius: 12px;
+    text-align: center;
+    padding: 10px 4px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    line-height: 1.2;
+    box-shadow: 0 4px 10px rgba(31,95,63,0.2);
+  }
+  .phase--2 .day-card__num {
+    background: linear-gradient(135deg, var(--color-gold-deep), var(--color-gold));
+  }
+  .phase--3 .day-card__num {
+    background: linear-gradient(135deg, var(--color-deep-green-dark), var(--color-deep-green));
+  }
+  .day-card__num small {
+    display: block;
+    font-size: 0.65rem;
+    font-weight: 400;
+    opacity: 0.85;
+  }
+  .day-card__body h4 {
+    margin: 0 0 4px;
+    font-size: 0.95rem;
+    color: var(--color-deep-green-dark);
+    line-height: 1.4;
+  }
+  .day-card__body p {
+    margin: 0;
+    font-size: 0.82rem;
+    color: var(--color-text-muted);
+    line-height: 1.5;
+  }
+
+  /* ===========================================
+     9. JOIN
+     =========================================== */
+  .join {
+    background: var(--grad-cream);
+    position: relative;
+  }
+  .join__steps {
+    list-style: none;
+    counter-reset: step;
+    padding: 0;
+    margin: 0 0 32px;
+    display: grid;
+    gap: 16px;
+  }
+  .join__steps li {
+    counter-increment: step;
+    background: #ffffff;
+    border-radius: var(--radius-card);
+    padding: 22px 22px 22px 78px;
+    position: relative;
+    box-shadow: var(--shadow-card);
+    border: 1px solid var(--color-border);
+  }
+  .join__steps li::before {
+    content: counter(step);
+    position: absolute;
+    left: 20px;
+    top: 22px;
+    width: 42px;
+    height: 42px;
+    background: linear-gradient(135deg, var(--color-gold-deep), var(--color-gold));
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.05rem;
+    box-shadow: 0 4px 12px rgba(184,154,79,0.3);
+  }
+  .join__steps h4 {
+    margin: 0 0 4px;
+    font-size: 1rem;
+    color: var(--color-deep-green-dark);
+  }
+  .join__steps p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+  }
+  .join__cta {
+    text-align: center;
+  }
+
+  /* CTA reassurance points */
+  .cta-points {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    max-width: 520px;
+    margin: 24px auto 0;
+  }
+  .cta-points li {
+    list-style: none;
+    background: #ffffff;
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    padding: 10px 12px 10px 36px;
+    font-size: 0.85rem;
+    color: var(--color-deep-green-dark);
+    position: relative;
+    text-align: left;
+    box-shadow: 0 2px 6px rgba(31,95,63,0.05);
+  }
+  .cta-points li::before {
+    content: "✓";
+    position: absolute;
+    left: 10px; top: 50%;
+    transform: translateY(-50%);
+    width: 20px; height: 20px;
+    border-radius: 50%;
+    background: var(--color-light-green);
+    color: var(--color-deep-green);
+    font-size: 0.7rem;
+    font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  /* ===========================================
+     CTA BUTTONS (shared)
+     =========================================== */
+  .cta-button {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--color-deep-green) 0%, var(--color-deep-green-dark) 100%);
+    color: #fff;
+    padding: 18px 32px;
+    border-radius: var(--radius-button);
+    font-weight: 700;
+    font-size: 1rem;
+    border: 2px solid var(--color-deep-green);
+    box-shadow: var(--shadow-button);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(31,95,63,0.32);
+  }
+  .cta-button--gold {
+    background: linear-gradient(135deg, var(--color-gold) 0%, var(--color-gold-deep) 100%);
+    color: #fff;
+    border-color: var(--color-gold-deep);
+    box-shadow: 0 8px 20px rgba(184,154,79,0.35);
+  }
+  .cta-button--gold:hover {
+    box-shadow: 0 12px 28px rgba(184,154,79,0.42);
+  }
+  .cta-note {
+    display: block;
+    margin-top: 12px;
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+  }
+
+  /* ===========================================
+     10. DISCLAIMER
+     =========================================== */
+  .disclaimer {
+    background: var(--grad-section-soft);
+  }
+  .disclaimer__box {
+    background: #ffffff;
+    border: 1px solid var(--color-border);
+    border-left: 4px solid var(--color-mid-green);
+    border-radius: 12px;
+    padding: 24px 22px;
+    box-shadow: var(--shadow-card);
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  .disclaimer__box p {
+    margin: 0 0 12px;
+    font-size: 0.88rem;
+    color: var(--color-text);
+    line-height: 1.8;
+  }
+  .disclaimer__box p:last-child { margin-bottom: 0; }
+
+  /* ===========================================
+     11. FINAL CTA
+     =========================================== */
+  .final-cta {
+    background:
+      radial-gradient(700px 380px at 80% 0%, rgba(217,194,122,0.22), transparent 60%),
+      radial-gradient(800px 400px at 0% 100%, rgba(111,191,138,0.25), transparent 60%),
+      linear-gradient(180deg, #ffffff 0%, #eaf6ee 100%);
+    text-align: center;
+    padding: 72px 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .final-cta__inner {
+    background: #ffffff;
+    border-radius: var(--radius-card-lg);
+    padding: 40px 26px;
+    max-width: 720px;
+    margin: 0 auto;
+    box-shadow: var(--shadow-card-strong);
+    border-top: 4px solid var(--color-gold);
+    position: relative;
+  }
+  .final-cta h2 {
+    font-size: 1.45rem;
+    color: var(--color-deep-green-dark);
+    margin: 0 0 14px;
+    line-height: 1.5;
+  }
+  .final-cta p {
+    color: var(--color-text-muted);
+    margin: 0 0 28px;
+    font-size: 0.95rem;
+  }
+
+  /* ===========================================
+     12. FOOTER
+     =========================================== */
+  .site-footer {
+    background: linear-gradient(180deg, var(--color-deep-green-dark) 0%, #0e2e1d 100%);
+    color: #d8efdf;
+    padding: 40px 20px 32px;
+    text-align: center;
+    font-size: 0.85rem;
+  }
+  .site-footer .brand-line {
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 6px;
+    font-size: 1rem;
+    letter-spacing: 0.04em;
+  }
+  .site-footer small {
+    display: block;
+    margin-top: 14px;
+    opacity: 0.7;
+    font-size: 0.75rem;
+  }
+
+  /* ===========================================
+     RESPONSIVE
+     =========================================== */
+  /* Header CTA — keep header readable when CTA is long */
+  @media (max-width: 520px) {
+    .brand__text small { display: none; }
+    .brand__text { font-size: 0.92rem; line-height: 1.2; }
+    .header-cta {
+      font-size: 0.7rem;
+      padding: 7px 12px;
+      letter-spacing: 0;
+    }
+  }
+
+  @media (min-width: 600px) {
+    .hero__title { font-size: 2.05rem; }
+    .section-title { font-size: 1.85rem; }
+
+    .empathy__grid {
+      grid-template-columns: 1fr 1fr;
+    }
+    .routine__grid {
+      grid-template-columns: 1fr 1fr;
+    }
+    .navigators__grid {
+      grid-template-columns: 1fr 1fr;
+    }
+    .changes__list {
+      grid-template-columns: 1fr 1fr;
+    }
+    .schedule__grid {
+      grid-template-columns: 1fr 1fr;
+    }
+    .cta-points {
+      grid-template-columns: repeat(4, 1fr);
+      max-width: 760px;
+    }
+    .cta-points li {
+      text-align: center;
+      padding: 10px 10px 10px 30px;
+      font-size: 0.78rem;
+    }
+  }
+
+  @media (min-width: 900px) {
+    section { padding: 88px 0; }
+
+    .hero { padding: 80px 0 96px; }
+    .hero__grid {
+      grid-template-columns: 1.1fr 1fr;
+      gap: 56px;
+    }
+    .hero__copy { text-align: left; }
+    .hero__cta-wrap { text-align: left; }
+    .hero__title { font-size: 2.4rem; }
+
+    .schedule__grid {
+      grid-template-columns: 1fr 1fr 1fr;
+    }
+    .join__steps {
+      grid-template-columns: 1fr 1fr 1fr;
+    }
+  }
+
+  /* ===========================================
+     HERO MAIN VISUAL FRAME (NEW)
+     - Maya & Raka が案内する18日間プログラム
+     =========================================== */
+  .hero-main-visual {
+    background: linear-gradient(160deg, #ffffff 0%, #f5faf6 50%, #eaf6ee 100%);
+    border-radius: var(--radius-card-lg);
+    padding: 28px 22px 24px;
+    box-shadow: var(--shadow-card-strong);
+    border: 1px solid var(--color-border);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-main-visual::before,
+  .hero-main-visual::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+  }
+  .hero-main-visual::before {
+    width: 140px; height: 140px;
+    background: radial-gradient(circle, rgba(217,194,122,0.25), transparent 70%);
+    top: -40px; right: -40px;
+  }
+  .hero-main-visual::after {
+    width: 160px; height: 160px;
+    background: radial-gradient(circle, rgba(111,191,138,0.22), transparent 70%);
+    bottom: -50px; left: -50px;
+  }
+  .hero-main-visual__title {
+    margin: 0 0 8px;
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    color: var(--color-gold-deep);
+    font-weight: 700;
+    position: relative;
+    z-index: 1;
+  }
+  .hero-main-visual__characters {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin: 8px 0 18px;
+    position: relative;
+    z-index: 1;
+  }
+  .hero-main-visual__heading {
+    font-size: 1.05rem;
+    color: var(--color-deep-green-dark);
+    margin: 0 0 6px;
+    font-weight: 700;
+    position: relative; z-index: 1;
+  }
+  .hero-main-visual__sub {
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+    margin: 0 0 18px;
+    position: relative; z-index: 1;
+  }
+  .hero-main-visual__items {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    position: relative; z-index: 1;
+  }
+  .hmv-item {
+    background: #ffffff;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    padding: 12px 6px 10px;
+    font-size: 0.7rem;
+    color: var(--color-deep-green-dark);
+    font-weight: 600;
+    line-height: 1.35;
+  }
+  .hmv-item__dot {
+    display: block;
+    width: 14px; height: 14px;
+    border-radius: 50%;
+    margin: 0 auto 6px;
+  }
+  .hmv-item--morning .hmv-item__dot { background: linear-gradient(135deg, #f7d56e, var(--color-gold-deep)); }
+  .hmv-item--evening .hmv-item__dot { background: linear-gradient(135deg, var(--color-mid-green), var(--color-deep-green)); }
+  .hmv-item--paper   .hmv-item__dot { background: linear-gradient(135deg, var(--color-light-green), var(--color-mid-green)); }
+
+  /* ===========================================
+     PORTRAIT PLACEHOLDERS (refined, image-ready)
+     - No CSS-drawn faces. Designed as elegant frames
+       to be replaced by real AI-generated images later.
+     - hero-persona  : compact horizontal profile card (Hero)
+     - nav-portrait  : large circular portrait (Navigators section)
+     =========================================== */
+
+  /* --- Hero compact persona card --- */
+  .hero-persona {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255,255,255,0.85);
+    border: 1px solid var(--color-border);
+    border-radius: 14px;
+    padding: 8px 12px 8px 8px;
+    flex: 1;
+    min-width: 0;
+    box-shadow: 0 4px 12px rgba(31,95,63,0.06);
+  }
+  .hero-persona__portrait {
+    width: 46px; height: 46px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    box-shadow: inset 0 2px 4px rgba(255,255,255,0.4),
+                0 3px 8px rgba(0,0,0,0.08);
+  }
+  .hero-persona--maya .hero-persona__portrait {
+    background:
+      radial-gradient(circle at 30% 25%, rgba(255,255,255,0.6), transparent 60%),
+      linear-gradient(160deg, #eaf6ee 0%, #6fbf8a 100%);
+  }
+  .hero-persona--raka .hero-persona__portrait {
+    background:
+      radial-gradient(circle at 30% 25%, rgba(255,255,255,0.6), transparent 60%),
+      linear-gradient(160deg, #f3ecd2 0%, #d9c27a 100%);
+  }
+  .hero-persona__portrait::before {
+    content: "";
+    position: absolute;
+    inset: 4px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.55);
+    pointer-events: none;
+  }
+  .hero-persona__initial {
+    font-family: "Georgia", "Hiragino Mincho ProN", "Yu Mincho", serif;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 1.05rem;
+    letter-spacing: 0.04em;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.15);
+    z-index: 1;
+    line-height: 1;
+  }
+  .hero-persona__info {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    min-width: 0;
+    line-height: 1.2;
+  }
+  .hero-persona__info strong {
+    color: var(--color-deep-green-dark);
+    font-size: 0.92rem;
+    line-height: 1.2;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .hero-persona__info small {
+    color: var(--color-text-muted);
+    font-size: 0.6rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    margin-top: 3px;
+  }
+
+  /* --- Navigator card portrait (refined frame) --- */
+  .nav-portrait {
+    width: 130px; height: 130px;
+    border-radius: 50%;
+    margin: -65px auto 18px;
+    border: 5px solid #ffffff;
+    box-shadow: var(--shadow-card-strong);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+  }
+  .nav-portrait--maya {
+    background:
+      radial-gradient(circle at 30% 25%, rgba(255,255,255,0.55), transparent 60%),
+      linear-gradient(160deg, #eaf6ee 0%, #d8efdf 35%, #6fbf8a 100%);
+  }
+  .nav-portrait--raka {
+    background:
+      radial-gradient(circle at 30% 25%, rgba(255,255,255,0.55), transparent 60%),
+      linear-gradient(160deg, #fbf8ef 0%, #f3ecd2 35%, #d9c27a 100%);
+  }
+  .nav-portrait::before {
+    content: "";
+    position: absolute;
+    inset: 8px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.5);
+    pointer-events: none;
+  }
+  .nav-portrait__name {
+    font-family: "Georgia", "Hiragino Mincho ProN", "Yu Mincho", serif;
+    font-size: 1.45rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    color: #ffffff;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.18);
+    z-index: 1;
+    line-height: 1.1;
+  }
+  .nav-portrait__sub {
+    font-size: 0.6rem;
+    letter-spacing: 0.22em;
+    color: rgba(255,255,255,0.95);
+    text-transform: uppercase;
+    margin-top: 6px;
+    z-index: 1;
+    font-weight: 500;
+  }
+
+  /* ===========================================
+     ROUTINE ILLUSTRATIONS (CSS-only)
+     - Morning: sun + phone + checklist
+     - Evening: notebook + pen + moon
+     =========================================== */
+  .routine-illust {
+    width: 100%;
+    height: 130px;
+    border-radius: 14px;
+    margin-bottom: 18px;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+  }
+  .routine-illust--morning {
+    background:
+      radial-gradient(160px 100px at 80% 100%, rgba(217,194,122,0.18), transparent 70%),
+      linear-gradient(180deg, #fff7d9 0%, #fbf3da 60%, #ffffff 100%);
+  }
+  .routine-illust--evening {
+    background:
+      radial-gradient(160px 100px at 20% 100%, rgba(111,191,138,0.18), transparent 70%),
+      linear-gradient(180deg, #d8efdf 0%, #eaf6ee 60%, #ffffff 100%);
+  }
+  /* SUN */
+  .illust-sun {
+    position: absolute;
+    top: 14px; left: 18px;
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #f7d56e 0%, #d9c27a 100%);
+    box-shadow:
+      0 0 0 6px rgba(217,194,122,0.22),
+      0 0 0 12px rgba(217,194,122,0.10);
+  }
+  /* PHONE with checklist */
+  .illust-phone {
+    position: absolute;
+    bottom: 8px; right: 24px;
+    width: 60px; height: 100px;
+    background: #ffffff;
+    border: 2px solid var(--color-deep-green);
+    border-radius: 8px;
+    padding: 10px 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    box-shadow: 0 4px 8px rgba(31,95,63,0.12);
+  }
+  .illust-phone__bar {
+    height: 4px;
+    background: var(--color-mid-green);
+    border-radius: 2px;
+    width: 60%;
+    margin: 0 auto 2px;
+  }
+  .illust-phone__check {
+    display: flex; align-items: center; gap: 5px;
+  }
+  .illust-phone__check::before {
+    content: "";
+    width: 9px; height: 9px;
+    border-radius: 2px;
+    background: var(--color-deep-green);
+    flex-shrink: 0;
+  }
+  .illust-phone__check::after {
+    content: "";
+    flex: 1;
+    height: 3px;
+    background: var(--color-light-green);
+    border-radius: 2px;
+  }
+  /* MOON */
+  .illust-moon {
+    position: absolute;
+    top: 14px; right: 22px;
+    width: 26px; height: 26px;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow:
+      inset -7px 0 0 0 var(--color-light-green),
+      0 0 0 5px rgba(111,191,138,0.18);
+  }
+  /* NOTEBOOK */
+  .illust-notebook {
+    position: absolute;
+    bottom: 14px; left: 22px;
+    width: 100px; height: 76px;
+    background: #ffffff;
+    border: 2px solid var(--color-deep-green);
+    border-radius: 6px;
+    padding: 10px 10px 10px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    box-shadow: 0 4px 8px rgba(31,95,63,0.12);
+  }
+  .illust-notebook::before {
+    content: "";
+    position: absolute;
+    left: 8px; top: 8px; bottom: 8px;
+    width: 3px;
+    background: var(--color-mid-green);
+    border-radius: 2px;
+  }
+  .illust-notebook__line {
+    height: 3px;
+    background: var(--color-light-green);
+    border-radius: 2px;
+  }
+  .illust-notebook__line--short    { width: 70%; }
+  .illust-notebook__line--shortest { width: 50%; }
+  /* PEN */
+  .illust-pen {
+    position: absolute;
+    top: 18px; left: 108px;
+    width: 8px; height: 64px;
+    background: linear-gradient(180deg, var(--color-gold-deep) 0%, var(--color-gold) 60%, #ffffff 60%, #ffffff 100%);
+    border-radius: 2px;
+    transform: rotate(22deg);
+    transform-origin: top center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.12);
+  }
+  .illust-pen::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0; height: 0;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 10px solid var(--color-deep-green-dark);
+  }
+
+  /* ===========================================
+     FLOW DIAGRAM (Join section)
+     =========================================== */
+  .flow-diagram {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin: 0 auto 32px;
+    max-width: 760px;
+  }
+  .flow-step {
+    background: #ffffff;
+    border: 1px solid var(--color-border);
+    border-radius: 14px;
+    padding: 14px 18px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    box-shadow: var(--shadow-card);
+  }
+  .flow-step__icon {
+    width: 40px; height: 40px;
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.95rem;
+    flex-shrink: 0;
+    box-shadow: 0 4px 10px rgba(31,95,63,0.18);
+  }
+  .flow-step--1 .flow-step__icon { background: linear-gradient(135deg, #25d366, #128c7e); }
+  .flow-step--2 .flow-step__icon { background: linear-gradient(135deg, var(--color-gold-deep), var(--color-gold)); }
+  .flow-step--3 .flow-step__icon { background: linear-gradient(135deg, var(--color-mid-green), var(--color-deep-green)); }
+  .flow-step--4 .flow-step__icon { background: linear-gradient(135deg, var(--color-deep-green-dark), var(--color-deep-green)); }
+  .flow-step__body strong {
+    display: block;
+    color: var(--color-deep-green-dark);
+    font-size: 0.92rem;
+    line-height: 1.4;
+  }
+  .flow-step__body small {
+    color: var(--color-text-muted);
+    font-size: 0.78rem;
+  }
+  .flow-arrow {
+    text-align: center;
+    color: var(--color-mid-green);
+    font-size: 1.3rem;
+    line-height: 1;
+    font-weight: 700;
+  }
+  @media (min-width: 720px) {
+    .flow-diagram {
+      grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr;
+      align-items: center;
+      max-width: 100%;
+      gap: 6px;
+    }
+    .flow-step {
+      flex-direction: column;
+      text-align: center;
+      gap: 10px;
+      padding: 18px 14px;
+    }
+    .flow-arrow {
+      transform: rotate(-90deg);
+      font-size: 1.5rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============================================
+     1. HEADER
+     ============================================ -->
+<header class="site-header">
+  <div class="site-header__inner">
+    <div class="brand">
+      <div class="brand__mark">KM</div>
+      <div class="brand__text">
+        Kelas Mindset Sukses
+        <small>18日間 無料プログラム</small>
+      </div>
+    </div>
+    <a href="#join" class="header-cta">無料で18日間の学びを受け取る</a>
+  </div>
+</header>
+
+<!-- ============================================
+     2. HERO (FIRST VIEW)
+     ============================================ -->
+<section class="hero">
+  <div class="container">
+    <div class="hero__grid">
+
+      <!-- Hero copy (left) -->
+      <div class="hero__copy">
+        <span class="hero__badge">完全無料 ／ 全18日間</span>
+        <h1 class="hero__title">
+          18日間で、<span class="accent">考え方と行動</span>を少しずつ整える無料プログラム
+        </h1>
+        <p class="hero__subtitle">
+          毎朝の短い学びと、毎夕の紙とペンを使ったワークで、<br>
+          自分の感情・考え方・行動習慣を少しずつ見つめ直していきます。
+        </p>
+        <div class="hero__cta-wrap">
+          <a href="#join" class="cta-button">無料で18日間の学びを受け取る</a>
+          <small class="cta-note">登録は1分で完了します</small>
+        </div>
+      </div>
+
+      <!-- Hero visual (right) -->
+      <!-- IMAGE_PLACEHOLDER: Maya and Raka character image (hero main visual) -->
+      <div class="hero__visual" aria-hidden="true">
+        <div class="hero-main-visual">
+          <p class="hero-main-visual__title">MAYA &amp; RAKA がご案内</p>
+
+          <div class="hero-main-visual__characters">
+            <!-- IMAGE_PLACEHOLDER: Maya character portrait -->
+            <div class="hero-persona hero-persona--maya">
+              <div class="hero-persona__portrait" aria-hidden="true">
+                <span class="hero-persona__initial">M</span>
+              </div>
+              <div class="hero-persona__info">
+                <strong>Maya</strong>
+                <small>AI Navigator</small>
+              </div>
+            </div>
+            <!-- IMAGE_PLACEHOLDER: Raka character portrait -->
+            <div class="hero-persona hero-persona--raka">
+              <div class="hero-persona__portrait" aria-hidden="true">
+                <span class="hero-persona__initial">R</span>
+              </div>
+              <div class="hero-persona__info">
+                <strong>Raka</strong>
+                <small>AI Navigator</small>
+              </div>
+            </div>
+          </div>
+
+          <h3 class="hero-main-visual__heading">18 Days Mindset Journey</h3>
+          <p class="hero-main-visual__sub">考え方・感情・行動を整える、18日間の旅</p>
+
+          <div class="hero-main-visual__items">
+            <div class="hmv-item hmv-item--morning">
+              <span class="hmv-item__dot"></span>
+              Morning<br>Lesson
+            </div>
+            <div class="hmv-item hmv-item--evening">
+              <span class="hmv-item__dot"></span>
+              Evening<br>Work
+            </div>
+            <div class="hmv-item hmv-item--paper">
+              <span class="hmv-item__dot"></span>
+              Paper<br>&amp; Pen
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     3. EMPATHY
+     ============================================ -->
+<section class="empathy">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">こんな気持ち、ありませんか</span>
+      <h2 class="section-title">こんなふうに感じていませんか？</h2>
+      <div class="deco-divider"><span></span></div>
+      <p class="section-lead">あなただけではありません。多くの人が同じ気持ちを抱えています。</p>
+    </div>
+    <div class="empathy__grid">
+      <div class="empathy-card"><p>今の生活を変えたいけれど、何から始めればいいかわからない</p></div>
+      <div class="empathy-card"><p>お金や将来に不安がある</p></div>
+      <div class="empathy-card"><p>成功したい気持ちはあるのに、行動が続かない</p></div>
+      <div class="empathy-card"><p>自分に自信が持てない</p></div>
+      <div class="empathy-card"><p>感情に流されて、やるべきことが後回しになる</p></div>
+      <div class="empathy-card"><p>もっと良い人生にしたいと思っている</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     4. ABOUT
+     ============================================ -->
+<section class="about">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">About</span>
+      <h2 class="section-title">Kelas Mindset Sukses とは</h2>
+      <div class="deco-divider"><span></span></div>
+      <p class="section-lead">考え方・感情・行動を整える、18日間の無料プログラム</p>
+    </div>
+    <div class="about__card">
+      <p>
+        Kelas Mindset Sukses は、18日間かけて、自分の考え方・感情・行動を見つめ直す無料プログラムです。
+      </p>
+      <p>
+        毎朝、短い講義を受け取り、毎夕、その内容に合わせたワークを紙とペンで行います。
+      </p>
+      <p>
+        無理なく、少しずつ。1日10分の積み重ねで、自分の内側を整えていく時間です。
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     5. ROUTINE
+     ============================================ -->
+<section class="routine">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Daily Rhythm</span>
+      <h2 class="section-title">朝の講義と夕方のワーク</h2>
+      <div class="deco-divider"><span></span></div>
+      <p class="section-lead">1日2回、短い時間で続けられる構成です</p>
+    </div>
+    <div class="routine__grid">
+      <div class="routine-card routine-card--morning">
+        <!-- IMAGE_PLACEHOLDER: Morning lesson image -->
+        <div class="routine-illust routine-illust--morning" aria-hidden="true">
+          <div class="illust-sun"></div>
+          <div class="illust-phone">
+            <div class="illust-phone__bar"></div>
+            <div class="illust-phone__check"></div>
+            <div class="illust-phone__check"></div>
+            <div class="illust-phone__check"></div>
+          </div>
+        </div>
+        <span class="routine-card__label">朝</span>
+        <h3 class="routine-card__title">毎朝の講義</h3>
+        <p class="routine-card__text">
+          1日の始まりに、考え方や感情との向き合い方をテーマにした短い講義をお届けします。スマホで気軽に読める長さです。
+        </p>
+      </div>
+      <div class="routine-card routine-card--evening">
+        <!-- IMAGE_PLACEHOLDER: Evening paper and pen work image -->
+        <div class="routine-illust routine-illust--evening" aria-hidden="true">
+          <div class="illust-moon"></div>
+          <div class="illust-notebook">
+            <div class="illust-notebook__line"></div>
+            <div class="illust-notebook__line illust-notebook__line--short"></div>
+            <div class="illust-notebook__line illust-notebook__line--shortest"></div>
+          </div>
+          <div class="illust-pen"></div>
+        </div>
+        <span class="routine-card__label">夕方</span>
+        <h3 class="routine-card__title">毎夕のワーク</h3>
+        <p class="routine-card__text">
+          一日の終わりに、紙とペンを使って自分の気持ちや行動を書き出します。書くことで、自分自身の本音に気づいていけます。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     6. NAVIGATORS (Maya & Raka)
+     ============================================ -->
+<section class="navigators">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">AI Navigators</span>
+      <h2 class="section-title">AIナビゲーター紹介</h2>
+      <div class="deco-divider"><span></span></div>
+      <p class="section-lead">2人のAIナビゲーターが、18日間あなたに寄り添います</p>
+    </div>
+    <div class="navigators__grid">
+
+      <div class="nav-card nav-card--maya">
+        <div class="nav-card__top"></div>
+        <!-- IMAGE_PLACEHOLDER: Maya character portrait -->
+        <div class="nav-portrait nav-portrait--maya" aria-hidden="true">
+          <span class="nav-portrait__name">Maya</span>
+          <span class="nav-portrait__sub">AI Navigator</span>
+        </div>
+        <div class="nav-card__body">
+          <h3>Maya</h3>
+          <span class="nav-card__role">やさしく寄り添うAIナビゲーター</span>
+          <p class="nav-card__text">
+            Mayaは、あなたの感情にやさしく寄り添うAIナビゲーターです。落ち込んだ日も、迷う日も、あなたの気持ちを受け止めます。
+          </p>
+          <div class="nav-card__tags">
+            <span>共感</span>
+            <span>やさしさ</span>
+            <span>感情の整理</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-card nav-card--raka">
+        <div class="nav-card__top"></div>
+        <!-- IMAGE_PLACEHOLDER: Raka character portrait -->
+        <div class="nav-portrait nav-portrait--raka" aria-hidden="true">
+          <span class="nav-portrait__name">Raka</span>
+          <span class="nav-portrait__sub">AI Navigator</span>
+        </div>
+        <div class="nav-card__body">
+          <h3>Raka</h3>
+          <span class="nav-card__role">行動を後押しするAIナビゲーター</span>
+          <p class="nav-card__text">
+            Rakaは、あなたの行動をやさしく後押しするAIナビゲーターです。小さな一歩を一緒に積み重ね、前に進む力をサポートします。
+          </p>
+          <div class="nav-card__tags">
+            <span>行動</span>
+            <span>習慣化</span>
+            <span>前進力</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <p class="nav-disclaimer">※ Maya と Raka はAIナビゲーターであり、実在の講師ではありません。</p>
+  </div>
+</section>
+
+<!-- ============================================
+     7. CHANGES
+     ============================================ -->
+<section class="changes">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Goals</span>
+      <h2 class="section-title">18日間で目指す変化</h2>
+      <div class="deco-divider"><span></span></div>
+      <p class="section-lead">プログラムを通して、あなたの内側に起こりうる変化です</p>
+    </div>
+    <ul class="changes__list">
+      <li>自分の感情に気づき、流されにくくなる</li>
+      <li>お金や将来への漠然とした不安が、少し整理される</li>
+      <li>「なぜ続かないか」を理解し、小さな行動を始められる</li>
+      <li>自分を責める時間が減り、前向きな言葉を選べるようになる</li>
+      <li>毎朝・毎夕の習慣で、生活にリズムが生まれる</li>
+      <li>これからの未来に向けた、自分なりの土台ができる</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================================
+     8. SCHEDULE — 3 phases
+     ============================================ -->
+<section class="schedule">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">18 Days Roadmap</span>
+      <h2 class="section-title">18日間の流れ</h2>
+      <div class="deco-divider"><span></span></div>
+      <p class="section-lead">3つのフェーズに分かれた、18日間のロードマップ</p>
+    </div>
+
+    <!-- Phase 1 -->
+    <div class="phase phase--1">
+      <div class="phase__head">
+        <div class="phase__num">P1</div>
+        <h3 class="phase__title">
+          自分を知る
+          <small>1〜6日目 ／ 今の自分を見つめ直す</small>
+        </h3>
+      </div>
+      <div class="schedule__grid">
+        <div class="day-card"><div class="day-card__num">1<small>日目</small></div><div class="day-card__body"><h4>なぜ人生はなかなか変わらないのか</h4><p>ワーク：今の自分を書き出す</p></div></div>
+        <div class="day-card"><div class="day-card__num">2<small>日目</small></div><div class="day-card__body"><h4>感情が行動を止める理由</h4><p>ワーク：最近感じた不安を書き出す</p></div></div>
+        <div class="day-card"><div class="day-card__num">3<small>日目</small></div><div class="day-card__body"><h4>お金への思い込みに気づく</h4><p>ワーク：お金に対する本音を書く</p></div></div>
+        <div class="day-card"><div class="day-card__num">4<small>日目</small></div><div class="day-card__body"><h4>成功する人と変わらない人の違い</h4><p>ワーク：自分の毎日の選択を振り返る</p></div></div>
+        <div class="day-card"><div class="day-card__num">5<small>日目</small></div><div class="day-card__body"><h4>自信は行動から生まれる</h4><p>ワーク：小さくできる行動を3つ書く</p></div></div>
+        <div class="day-card"><div class="day-card__num">6<small>日目</small></div><div class="day-card__body"><h4>前向きに進む人の共通点</h4><p>ワーク：理想の未来を書き出す</p></div></div>
+      </div>
+    </div>
+
+    <!-- Phase 2 -->
+    <div class="phase phase--2">
+      <div class="phase__head">
+        <div class="phase__num">P2</div>
+        <h3 class="phase__title">
+          考え方を整える
+          <small>7〜12日目 ／ 内側のブロックをほどいていく</small>
+        </h3>
+      </div>
+      <div class="schedule__grid">
+        <div class="day-card"><div class="day-card__num">7<small>日目</small></div><div class="day-card__body"><h4>朝の習慣が人生を作る</h4><p>ワーク：明日の朝にやることを決める</p></div></div>
+        <div class="day-card"><div class="day-card__num">8<small>日目</small></div><div class="day-card__body"><h4>失敗を怖がらない考え方</h4><p>ワーク：過去の失敗から学んだことを書く</p></div></div>
+        <div class="day-card"><div class="day-card__num">9<small>日目</small></div><div class="day-card__body"><h4>自分を責める人が前に進めない理由</h4><p>ワーク：自分にかけたい言葉を書く</p></div></div>
+        <div class="day-card"><div class="day-card__num">10<small>日目</small></div><div class="day-card__body"><h4>行動できる人の考え方</h4><p>ワーク：今日できた小さな行動を書く</p></div></div>
+        <div class="day-card"><div class="day-card__num">11<small>日目</small></div><div class="day-card__body"><h4>感情を整えると人生が動き出す</h4><p>ワーク：怒り・不安・焦りを書き出す</p></div></div>
+        <div class="day-card"><div class="day-card__num">12<small>日目</small></div><div class="day-card__body"><h4>周りの環境が自分を作る</h4><p>ワーク：自分を下げる環境を書き出す</p></div></div>
+      </div>
+    </div>
+
+    <!-- Phase 3 -->
+    <div class="phase phase--3">
+      <div class="phase__head">
+        <div class="phase__num">P3</div>
+        <h3 class="phase__title">
+          行動を始める
+          <small>13〜18日目 ／ 小さな一歩を、未来へつなげる</small>
+        </h3>
+      </div>
+      <div class="schedule__grid">
+        <div class="day-card"><div class="day-card__num">13<small>日目</small></div><div class="day-card__body"><h4>目標は大きく、行動は小さく</h4><p>ワーク：目標を小さな行動に分ける</p></div></div>
+        <div class="day-card"><div class="day-card__num">14<small>日目</small></div><div class="day-card__body"><h4>1日10分の行動が未来の土台を作る</h4><p>ワーク：明日10分だけやることを書く</p></div></div>
+        <div class="day-card"><div class="day-card__num">15<small>日目</small></div><div class="day-card__body"><h4>お金を稼ぐ前に必要な考え方</h4><p>ワーク：自分にできる価値提供を書く</p></div></div>
+        <div class="day-card"><div class="day-card__num">16<small>日目</small></div><div class="day-card__body"><h4>前に進む人は記録を残す</h4><p>ワーク：今日の気づきを3つ書く</p></div></div>
+        <div class="day-card"><div class="day-card__num">17<small>日目</small></div><div class="day-card__body"><h4>56日間続ける意味</h4><p>ワーク：続けたい理由を書く</p></div></div>
+        <div class="day-card"><div class="day-card__num">18<small>日目</small></div><div class="day-card__body"><h4>次のステージへ進む準備</h4><p>ワーク：18日間の変化を振り返る</p></div></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================
+     9. JOIN
+     ============================================ -->
+<section class="join" id="join">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">How to Join</span>
+      <h2 class="section-title">参加方法</h2>
+      <div class="deco-divider"><span></span></div>
+      <p class="section-lead">3つのステップで、今日から始められます</p>
+    </div>
+    <!-- Flow diagram: WhatsApp登録 → 朝の講義 → 夕方のワーク → 18日間継続 -->
+    <div class="flow-diagram" aria-label="参加の流れ">
+      <div class="flow-step flow-step--1">
+        <div class="flow-step__icon">WA</div>
+        <div class="flow-step__body">
+          <strong>WhatsApp登録</strong>
+          <small>1分で完了</small>
+        </div>
+      </div>
+      <div class="flow-arrow" aria-hidden="true">↓</div>
+
+      <div class="flow-step flow-step--2">
+        <div class="flow-step__icon">朝</div>
+        <div class="flow-step__body">
+          <strong>朝の講義を受け取る</strong>
+          <small>1日10分の学び</small>
+        </div>
+      </div>
+      <div class="flow-arrow" aria-hidden="true">↓</div>
+
+      <div class="flow-step flow-step--3">
+        <div class="flow-step__icon">夕</div>
+        <div class="flow-step__body">
+          <strong>夕方に紙とペンでワーク</strong>
+          <small>5〜10分書き出す</small>
+        </div>
+      </div>
+      <div class="flow-arrow" aria-hidden="true">↓</div>
+
+      <div class="flow-step flow-step--4">
+        <div class="flow-step__icon">18</div>
+        <div class="flow-step__body">
+          <strong>18日間継続</strong>
+          <small>少しずつ自分を整える</small>
+        </div>
+      </div>
+    </div>
+    <div class="join__cta">
+      <!-- WHATSAPP_LINK_PLACEHOLDER:後でWhatsAppのリンクに差し替え -->
+      <a href="#" class="cta-button cta-button--gold" id="whatsapp-cta">
+        無料で18日間の学びを受け取る
+      </a>
+      <small class="cta-note">※ 参加費は無料です</small>
+
+      <ul class="cta-points">
+        <li>無料で参加できる</li>
+        <li>スマホで参加可能</li>
+        <li>紙とペンだけでOK</li>
+        <li>1日10分から</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     10. DISCLAIMER
+     ============================================ -->
+<section class="disclaimer">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Notice</span>
+      <h2 class="section-title">参加にあたって</h2>
+      <div class="deco-divider"><span></span></div>
+    </div>
+    <div class="disclaimer__box">
+      <p>
+        このプログラムは、短期間で必ず収入が増えることや、投資・副業で成功することを保証するものではありません。
+      </p>
+      <p>
+        目的は、自分自身の考え方・感情・行動を整え、より良い未来に向けた土台を作ることです。
+      </p>
+      <p>
+        無理のないペースで、自分の心と向き合う時間として参加してください。
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     11. FINAL CTA
+     ============================================ -->
+<section class="final-cta">
+  <div class="container">
+    <div class="final-cta__inner">
+      <h2>18日後の自分に、<br>少しだけ期待してみませんか？</h2>
+      <p>
+        参加費は無料です。<br>
+        毎朝の講義と、毎夕の紙のワーク。<br>
+        たった1日10分から、自分を整える時間を始めましょう。
+      </p>
+      <!-- WHATSAPP_LINK_PLACEHOLDER:後でWhatsAppのリンクに差し替え -->
+      <a href="#" class="cta-button" id="whatsapp-cta-final">
+        無料で18日間の学びを受け取る
+      </a>
+      <small class="cta-note">登録は1分で完了します</small>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     12. FOOTER
+     ============================================ -->
+<footer class="site-footer">
+  <div class="brand-line">Kelas Mindset Sukses</div>
+  <div>AIナビゲーター Maya &amp; Raka と一緒に、18日間。</div>
+  <div style="margin-top:14px;">
+    <a href="./index-id.html" style="color:#ffffff;text-decoration:underline;opacity:0.9;font-size:0.85rem;">インドネシア語版を見る →</a>
+  </div>
+  <small>&copy; Kelas Mindset Sukses. All rights reserved.</small>
+</footer>
+
+</body>
+</html>
